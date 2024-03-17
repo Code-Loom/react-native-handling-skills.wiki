@@ -24,9 +24,6 @@ error Failed to build iOS project. We ran "xcodebuild" command but it exited wit
 [Error message]
 ```
 homebrew-core is a shallow clone.
-```
-
-```
 To brew update, first run:
   git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 This command may take a few minutes to run due to the large size of the repository. This restriction has been made on GitHub's request because updating shallow clones is an extremely expensive operation due to the tree layout and traffic of Homebrew/homebrew-core and Homebrew/homebrew-cask. We don't do this for you automatically to avoid repeatedly performing an expensive unshallow operation in CI systems (which should instead be fixed to not use shallow clones). Sorry for the inconvenience!
@@ -37,7 +34,7 @@ This command may take a few minutes to run due to the large size of the reposito
 ```
 git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 ``` 
-해당 명령어를 terminal cli 에 입력하고 brew update 명령어를 입력했더니 무사히 진행
+* 해당 명령어를 terminal cli 에 입력하고 brew update 명령어를 입력했더니 무사히 진행
 
 ### 5. Brew 버전 확인
 
@@ -70,19 +67,17 @@ homebrew-core is a shallow clone. homebrew-cask is a shallow clone.
 ```
 
 [Solution]
-* homebrew - homebrew-core is a shallow clone 에러 해결.
-
+* homebrew-core is a shallow clone 에러 해결.
 * https://sas-study.tistory.com/486
 
 ### 6. Ruby 설치 시 rbenv를 통해서 설치 해야 함
 * https://mac-user-guide.tistory.com/173
 
 [Solution]
-설치 가능 버전 확인 rbenv install -l
+* 설치 가능 버전 확인 rbenv install -l
 
 ### 7. Ruby 설치 완료
-
-##### rbenv versions￼
+* rbenv versions
 * https://chosunghyun18.tistory.com/12
 * https://mac-user-guide.tistory.com/173
 
