@@ -40,6 +40,7 @@ git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 해당 명령어를 terminal cli 에 입력하고 brew update 명령어를 입력했더니 무사히 진행
 
 ### 5. Brew 버전 확인
+
 ```
 leekyunghee@leekyungheeui-MacBookPro ~ lecture/#17-kyunghee ●✚  git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 remote: Enumerating objects: 683064
