@@ -33,7 +33,6 @@ This command may take a few minutes to run due to the large size of the reposito
 [Solution]
 ```
 git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
-``` 
-
-* 해당 명령어를 terminal cli 에 입력하고 brew update 명령어를 입력했더니 무사히 진행
+```
+해당 명령어를 terminal cli 에 입력하고 brew update 명령어를 입력했더니 무사히 진행
 
