@@ -22,7 +22,9 @@ error Failed to build iOS project. We ran "xcodebuild" command but it exited wit
 * home brew update를 진행하고자 brew update 명령문을 날리는 순간 에러 발생 
 
 [Error message]
+```
 homebrew-core is a shallow clone.
+```
 
 ```
 To brew update, first run:
@@ -63,10 +65,11 @@ From https://github.com/Homebrew/homebrew-cask
 
 [Error message]
 ```
-Error: homebrew-core is a shallow clone. homebrew-cask is a shallow clone.
+homebrew-core is a shallow clone. homebrew-cask is a shallow clone.
 ```
+
 [Solution]
-homebrew - homebrew-core is a shallow clone 에러 해결.
+* homebrew - homebrew-core is a shallow clone 에러 해결.
 
 * https://sas-study.tistory.com/486
 
@@ -87,7 +90,6 @@ homebrew - homebrew-core is a shallow clone 에러 해결.
 ### 9. 진행 중
 
 ### 10. Mac OS Sonoma 업데이트 후 brew install cocopods
-
 [Solution]
 * pod --version 으로 확인 필요
 
@@ -113,5 +115,4 @@ error Failed to build iOS project. We ran "xcodebuild" command but it exited wit
 [Solution]
 Showing Recent Issues :
 * Unable to load contents of file list: '/Target Support Files/Pods-LearnReactNative/Pods-LearnReactNative-resources-Debug-input-files.xcfilelist'
-
-Pod 위치에서 update 
+* Pod 위치에서 update 
