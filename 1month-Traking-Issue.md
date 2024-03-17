@@ -29,9 +29,8 @@ To brew update, first run:
   git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 This command may take a few minutes to run due to the large size of the repository. This restriction has been made on GitHub's request because updating shallow clones is an extremely expensive operation due to the tree layout and traffic of Homebrew/homebrew-core and Homebrew/homebrew-cask. We don't do this for you automatically to avoid repeatedly performing an expensive unshallow operation in CI systems (which should instead be fixed to not use shallow clones). Sorry for the inconvenience!
 ```
-
 위와 같은 에러 메시지를 뱉어냈다.
- 
+
 [Solution]
 ```
 git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
@@ -71,7 +70,7 @@ homebrew - homebrew-core is a shallow clone 에러 해결.
 
 * https://sas-study.tistory.com/486
 
-### 6. Ruby 설치시 rbenv를 통해서 설치 해야함
+### 6. Ruby 설치 시 rbenv를 통해서 설치 해야 함
 * https://mac-user-guide.tistory.com/173
 
 [Solution]
@@ -85,11 +84,12 @@ homebrew - homebrew-core is a shallow clone 에러 해결.
 
 ### 8. Make 부터 상당히 시간이 오래 걸림
 
-### 9. 진행중
+### 9. 진행 중
 
 ### 10. Mac OS Sonoma 업데이트 후 brew install cocopods
+
 [Solution]
-pod --version 으로 확인 필요
+* pod --version 으로 확인 필요
 
 ### 11. Xcode update
 -> 15.2
