@@ -13,7 +13,7 @@
 
 ### 3. 빌드 에러
 [Error message]
-```
+```bash
 error Failed to build iOS project. We ran "xcodebuild" command but it exited with error code 65. To debug build logs further, consider building your app with Xcode.app, by opening LearnReactNative.xcodeproj.
 ```
 
@@ -22,7 +22,7 @@ error Failed to build iOS project. We ran "xcodebuild" command but it exited wit
 * home brew update를 진행하고자 brew update 명령문을 날리는 순간 에러 발생 
 
 [Error message]
-```
+```bash
 homebrew-core is a shallow clone.
 To brew update, first run:
   git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
@@ -31,14 +31,14 @@ This command may take a few minutes to run due to the large size of the reposito
 위와 같은 에러 메시지를 뱉어냈다.
 
 [Solution]
-```
+```bash
 git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 ```
 해당 명령어를 terminal cli 에 입력하고 brew update 명령어를 입력했더니 무사히 진행
 
 ### 5. Brew 버전 확인
 
-```
+```bash
 leekyunghee@leekyungheeui-MacBookPro ~ lecture/#17-kyunghee ●✚  git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow
 remote: Enumerating objects: 683064
 remote: Enumerating objects: 690519
@@ -62,7 +62,7 @@ From https://github.com/Homebrew/homebrew-cask
 ```
 
 [Error message]
-```
+```bash
 homebrew-core is a shallow clone. homebrew-cask is a shallow clone.
 ```
 
@@ -95,7 +95,7 @@ homebrew-core is a shallow clone. homebrew-cask is a shallow clone.
 ### 12. Run error
 Default simulator check
 [Error message]
-```
+```bash
 info Found Xcode project "LearnReactNative.xcodeproj" error No simulator available with name "iPhone 14". info Run CLI with --verbose flag for more details. error Command failed with exit code 1.
 ```
 
@@ -104,7 +104,7 @@ info Found Xcode project "LearnReactNative.xcodeproj" error No simulator availab
 
 ### 13. Build failed
 [Error message]
-```
+```bash
 error Failed to build iOS project. We ran "xcodebuild" command but it exited with error code 65. To debug build logs further, consider building your app with Xcode.app, by opening
 ```
 
