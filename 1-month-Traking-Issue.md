@@ -14,7 +14,7 @@
 ### 3. 빌드 에러
 [Error message]
 ```bash
-error Failed to build iOS project. We ran "xcodebuild" command but it exited with error code 65. To debug build logs further, consider building your app with Xcode.app, by opening LearnReactNative.xcodeproj.
+echo "error Failed to build iOS project. We ran "xcodebuild" command but it exited with error code 65. To debug build logs further, consider building your app with Xcode.app, by opening LearnReactNative.xcodeproj."
 ```
 
 ### 4. Brew update error
